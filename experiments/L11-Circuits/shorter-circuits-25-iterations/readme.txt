@@ -1,3 +1,11 @@
+Brenda's message:
+
+Based on Hugo's spreadsheet of our electronic structure benchmarks for L11, the best molecules to run are re_m04 and pd_m07. I would start with re_m04 (the transition state between the reactants and first intermediate) because it has a slightly smaller max fragment size of 128 qubits. It has 15 fragments, so I would run those fragments first. If you can't do the biggest 128-qubit fragment, I would run the others. 
+
+If we can go up to 136 qubits, we can do pd_m07. If not, next priorities should be re_m03 and re_m05, near the first transition state. 
+
+---
+
 Wayne's message:
 
 The 5 most important points on the full reaction pathway are:
